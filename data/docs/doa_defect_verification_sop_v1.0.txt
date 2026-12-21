@@ -1,0 +1,6 @@
+Dead-on-Arrival (DOA) Defect Verification SOP
+Version: 1.0 | Effective Date: 2026-02-15 | Department: Products
+
+A product qualifies as DOA if it fails to power on or exhibits a confirmed factory hardware defect within 7 days of delivery.
+Technicians must capture serial/IMEI photo, unboxing video if available, and run brand diagnostic tool to generate a DOA ticket number.
+DOA claims for ACs, TVs above 43 inches, and refrigerators require a brand technician home-visit report before replacement dispatch.

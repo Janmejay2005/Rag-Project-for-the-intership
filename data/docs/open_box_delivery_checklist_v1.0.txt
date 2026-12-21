@@ -1,0 +1,5 @@
+Open-Box Delivery Verification Checklist
+Version: 1.0 | Effective Date: 2026-05-12 | Department: Orders
+
+Courier partners must cut the outer tamper-evident seal in the customer's presence and confirm model, serial/IMEI, physical screen integrity, and inbox accessories.
+Customers share the delivery OTP only AFTER completing physical inspection. Transit damage reported after OTP sign-off without unboxing proof escalates to L2 review.

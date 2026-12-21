@@ -1,0 +1,5 @@
+PCI-DSS Payment Security Basics for Staff
+Version: 1.0 | Effective Date: 2026-03-25 | Department: Orders
+
+Staff must NEVER record, type, screenshot, or store customer 16-digit card numbers, expiry dates, CVV, or PINs in tickets, spreadsheets, or chat tools.
+All online card payments flow strictly through the tokenized PCI-DSS Level 1 payment gateway. Phone-based payment requests must send a secure payment link only.

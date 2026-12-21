@@ -1,0 +1,6 @@
+Order Cancellation SOP
+Version: 1.0 | Effective Date: 2026-02-05 | Department: Orders
+
+Customers can cancel orders free of charge anytime before the order status reaches 'Dispatched'.
+Once dispatched, cancellation converts to a doorstep refusal or standard return request after delivery.
+Pre-order flagship smartphones require a Rs. 2,000 booking deposit, fully refundable if cancelled prior to dispatch.

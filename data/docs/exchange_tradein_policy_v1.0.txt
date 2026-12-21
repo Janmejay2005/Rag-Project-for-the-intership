@@ -1,0 +1,6 @@
+Old Device Exchange and Trade-In Policy
+Version: 1.0 | Effective Date: 2026-04-01 | Department: Customers
+
+Customers may trade in working smartphones and laptops up to 5 years old against purchases above Rs. 15,000.
+Devices must pass a 12-point diagnostic check (screen, battery health >= 70 percent, Wi-Fi, camera, charging port).
+Data wipe certificate is issued after factory reset before final trade-in credit is deducted from the invoice.
