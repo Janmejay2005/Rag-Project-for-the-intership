@@ -1,0 +1,6 @@
+Indore Electronics Store — Store Hours and Branches
+Version: 1.0 | Effective Date: 2026-01-01 | Department: Customers
+
+All three Indore branches (Vijay Nagar, Palasia, and Rajwada) operate daily from 10:00 AM to 9:00 PM IST.
+Service desks close at 8:00 PM IST. Holiday closure applies only on Republic Day (26 Jan), Independence Day (15 Aug), and Gandhi Jayanti (2 Oct).
+Central helpline number (synthetic): 0731-555-0199. Customer care email: support@indore-electronics.example.

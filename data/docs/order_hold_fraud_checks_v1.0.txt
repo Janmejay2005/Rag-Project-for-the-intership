@@ -1,0 +1,5 @@
+Order Hold and Fraud Screening Policy
+Version: 1.0 | Effective Date: 2026-03-18 | Department: Orders
+
+Orders exceeding Rs. 60,000 with mismatched billing and shipping addresses enter a temporary 6-hour fraud verification hold.
+Risk team confirms order intent via registered phone call; unverified orders are auto-cancelled and refunded within 48 hours.

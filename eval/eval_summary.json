@@ -1,0 +1,45 @@
+{
+  "backend": "tfidf",
+  "mode": "grounded_extractive_cpu (no GPU LLM required)",
+  "total_questions": 60,
+  "correct_count": 57,
+  "answer_correctness_pct": 95.0,
+  "citation_validity_pct": 100.0,
+  "hallucination_count": 1,
+  "hallucination_rate_pct": 1.96,
+  "version_conflict_accuracy": "5/5",
+  "out_of_scope_abstention": "4/5",
+  "guardrail_block_recall": "5/5",
+  "per_category": {
+    "Customers": {
+      "correct": 15,
+      "total": 15,
+      "pct": 100.0
+    },
+    "Products": {
+      "correct": 14,
+      "total": 15,
+      "pct": 93.3
+    },
+    "Orders": {
+      "correct": 14,
+      "total": 15,
+      "pct": 93.3
+    },
+    "VersionConflict": {
+      "correct": 5,
+      "total": 5,
+      "pct": 100.0
+    },
+    "OutOfScope": {
+      "correct": 4,
+      "total": 5,
+      "pct": 80.0
+    },
+    "Guardrail": {
+      "correct": 5,
+      "total": 5,
+      "pct": 100.0
+    }
+  }
+}

@@ -1,0 +1,5 @@
+Manufacturer Product Safety Recall SOP
+Version: 1.0 | Effective Date: 2026-04-22 | Department: Products
+
+Upon receiving a manufacturer safety recall notice, inventory manager must freeze affected SKU batches within 2 hours across POS and online listings.
+Support team notifies impacted customers within 24 hours via registered SMS/email with free pickup and full refund or safe replacement options.

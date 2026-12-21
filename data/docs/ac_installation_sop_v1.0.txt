@@ -1,0 +1,6 @@
+Split Air Conditioner Installation SOP
+Version: 1.0 | Effective Date: 2026-04-10 | Department: Products
+
+Standard split AC installation covers indoor/outdoor unit mounting and up to 3 meters of copper piping.
+Extra copper piping is billed at Rs. 850 per meter plus GST. Stabilizer is mandatory for voltage zones outside 180V-260V.
+Outdoor condenser unit must maintain at least 30 cm rear airflow clearance and weather-shielded bracket mounting.

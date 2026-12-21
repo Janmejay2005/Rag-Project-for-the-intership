@@ -1,0 +1,6 @@
+Refund Processing Timeline and Modes
+Version: 1.0 | Effective Date: 2026-03-10 | Department: Orders
+
+Approved refunds are initiated within 24 hours of successful return QC inspection.
+UPI refunds settle in 1 to 2 business days; Credit/Debit Card refunds settle in 5 to 7 business days; NetBanking takes 3 to 5 business days.
+COD order refunds are credited via NEFT/UPI only to the verified customer bank account within 3 business days after QC approval.

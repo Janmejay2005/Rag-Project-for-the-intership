@@ -1,0 +1,5 @@
+Damaged-in-Transit Courier Claim SOP
+Version: 1.0 | Effective Date: 2026-05-01 | Department: Orders
+
+Customers must report visible shipping damage within 48 hours of delivery with 4 clear photos (outer box, shipping label, inner cushioning, damaged product).
+Verified claims receive replacement dispatch within 2 business days while the operations team files a parallel insurer claim with the courier partner.

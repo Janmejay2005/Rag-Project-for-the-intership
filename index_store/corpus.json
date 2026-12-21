@@ -1,0 +1,1105 @@
+{
+  "backend": "tfidf",
+  "doc_count": 36,
+  "active_docs": 30,
+  "superseded_docs": 4,
+  "duplicate_docs": 2,
+  "vector_count": 36,
+  "dimension": 837,
+  "titles": {
+    "ac_installation_sop_v1.0.txt": "Split Air Conditioner Installation SOP",
+    "audio_accessories_warranty_v1.0.txt": "Audio Gear and Accessories Warranty Policy",
+    "battery_disposal_ewaste_v1.0.txt": "Battery Safety and E-Waste Recycling Policy",
+    "bulk_corporate_orders_v1.0.txt": "Bulk and Corporate Procurement Orders Policy",
+    "cod_payment_rules_v1.0.pdf": "Cash on Delivery (COD) Rules",
+    "customer_support_sla_v1.0.docx": "Customer Support SLA \u2014 Version 1.0 (2025-03-01",
+    "customer_support_sla_v2.0.docx": "Customer Support SLA \u2014 Version 2.0 (2026-05-10",
+    "damaged_in_transit_claim_sop_v1.0.txt": "Damaged-in-Transit Courier Claim SOP",
+    "demo_unit_clearance_rules_v1.0.txt": "Showroom Demo Unit & Open-Box Clearance Rules",
+    "dispatch_packaging_sop_v1.0.txt": "Warehouse Dispatch & Protective Packaging SOP",
+    "doa_defect_verification_sop_v1.0.txt": "Dead-on-Arrival (DOA) Defect Verification SOP",
+    "dpdp_customer_privacy_sop_v1.0.txt": "Customer Privacy and DPDP Act 2023 Handling SOP",
+    "emi_no_cost_policy_v1.0.docx": "No-Cost EMI and Card Financing Policy",
+    "escalation_matrix_v1.0.docx": "Customer Complaint Escalation Matrix",
+    "exchange_tradein_policy_v1.0.txt": "Old Device Exchange and Trade-In Policy",
+    "extended_warranty_policy_v1.0.pdf": "Indore Electronics Store ? Internal Policy (Confidential",
+    "extended_warranty_policy_v2.0.pdf": "Extended Warranty Protection Plan ? Version 2.0",
+    "gst_invoice_reissue_policy_v1.0.pdf": "GST Invoice and B2B Billing Policy",
+    "laptop_catalog_specs_v1.0.docx": "Laptop Product Specifications & Pricing",
+    "loyalty_rewards_faq_v1.0.txt": "Indore Rewards Loyalty Program FAQ",
+    "open_box_delivery_checklist_v1.0.txt": "Open-Box Delivery Verification Checklist",
+    "order_cancellation_sop_v1.0.txt": "Order Cancellation SOP",
+    "order_hold_fraud_checks_v1.0.txt": "Order Hold and Fraud Screening Policy",
+    "pci_dss_payment_security_v1.0.txt": "PCI-DSS Payment Security Basics for Staff",
+    "price_match_guarantee_v1.0.txt": "Indore Price Match Guarantee Policy",
+    "product_safety_recall_sop_v1.0.txt": "Manufacturer Product Safety Recall SOP",
+    "product_safety_recall_sop_v1.0_backup.txt": "Manufacturer Product Safety Recall SOP",
+    "refund_processing_sla_v1.0.txt": "Refund Processing Timeline and Modes",
+    "return_policy_v1.0.pdf": "Return Policy ? Version 1.0",
+    "return_policy_v2.0.pdf": "Return Policy ? Version 2.0",
+    "return_policy_v2.0_copy.pdf": "Return Policy ? Version 2.0",
+    "shipping_delivery_policy_v1.0.docx": "Shipping & Delivery Policy \u2014 Version 1.0 (2025-04-01",
+    "shipping_delivery_policy_v2.0.docx": "Shipping & Delivery Policy \u2014 Version 2.0 (2026-06-15",
+    "smartphone_specs_catalog_v1.0.docx": "Smartphone Specs & Standard Warranty Matrix",
+    "store_hours_and_branches_v1.0.txt": "Indore Electronics Store \u2014 Store Hours and Branches",
+    "tv_installation_guide_v1.0.docx": "Smart TV Wall-Mount Installation Guide & Charges"
+  },
+  "docs_summary": [
+    {
+      "name": "ac_installation_sop_v1.0.txt",
+      "title": "Split Air Conditioner Installation SOP",
+      "chars": 444,
+      "doc_name": "ac_installation_sop_v1.0.txt",
+      "doc_family": "ac_installation_sop",
+      "department": "Products",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2026-04-10",
+      "sha256": "45f986ac21306140",
+      "status": "active"
+    },
+    {
+      "name": "audio_accessories_warranty_v1.0.txt",
+      "title": "Audio Gear and Accessories Warranty Policy",
+      "chars": 384,
+      "doc_name": "audio_accessories_warranty_v1.0.txt",
+      "doc_family": "audio_accessories_warranty",
+      "department": "Products",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2026-01-25",
+      "sha256": "2a51bdf2dabb9c56",
+      "status": "active"
+    },
+    {
+      "name": "battery_disposal_ewaste_v1.0.txt",
+      "title": "Battery Safety and E-Waste Recycling Policy",
+      "chars": 412,
+      "doc_name": "battery_disposal_ewaste_v1.0.txt",
+      "doc_family": "battery_disposal_ewaste",
+      "department": "Products",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2026-02-28",
+      "sha256": "f9d91a9caed2d7f6",
+      "status": "active"
+    },
+    {
+      "name": "bulk_corporate_orders_v1.0.txt",
+      "title": "Bulk and Corporate Procurement Orders Policy",
+      "chars": 373,
+      "doc_name": "bulk_corporate_orders_v1.0.txt",
+      "doc_family": "bulk_corporate_orders",
+      "department": "Orders",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2026-04-08",
+      "sha256": "2727b62d4096919d",
+      "status": "active"
+    },
+    {
+      "name": "cod_payment_rules_v1.0.pdf",
+      "title": "Cash on Delivery (COD) Rules",
+      "chars": 560,
+      "doc_name": "cod_payment_rules_v1.0.pdf",
+      "doc_family": "cod_payment_rules",
+      "department": "Orders",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2026-01-10",
+      "sha256": "7d46bdbd7d875713",
+      "status": "active"
+    },
+    {
+      "name": "customer_support_sla_v1.0.docx",
+      "title": "Customer Support SLA \u2014 Version 1.0 (2025-03-01",
+      "chars": 354,
+      "doc_name": "customer_support_sla_v1.0.docx",
+      "doc_family": "customer_support_sla",
+      "department": "Customers",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2025-03-01",
+      "sha256": "dc325e65d822143f",
+      "status": "superseded"
+    },
+    {
+      "name": "customer_support_sla_v2.0.docx",
+      "title": "Customer Support SLA \u2014 Version 2.0 (2026-05-10",
+      "chars": 508,
+      "doc_name": "customer_support_sla_v2.0.docx",
+      "doc_family": "customer_support_sla",
+      "department": "Customers",
+      "version": "2.0",
+      "version_key": [
+        2,
+        0
+      ],
+      "effective_date": "2026-05-10",
+      "sha256": "779f643f8af76bdc",
+      "status": "active"
+    },
+    {
+      "name": "damaged_in_transit_claim_sop_v1.0.txt",
+      "title": "Damaged-in-Transit Courier Claim SOP",
+      "chars": 409,
+      "doc_name": "damaged_in_transit_claim_sop_v1.0.txt",
+      "doc_family": "damaged_in_transit_claim_sop",
+      "department": "Orders",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2026-05-01",
+      "sha256": "8a0439ab4e8d6bb9",
+      "status": "active"
+    },
+    {
+      "name": "demo_unit_clearance_rules_v1.0.txt",
+      "title": "Showroom Demo Unit & Open-Box Clearance Rules",
+      "chars": 361,
+      "doc_name": "demo_unit_clearance_rules_v1.0.txt",
+      "doc_family": "demo_unit_clearance_rules",
+      "department": "Products",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2026-05-05",
+      "sha256": "cb90394cd9cd613f",
+      "status": "active"
+    },
+    {
+      "name": "dispatch_packaging_sop_v1.0.txt",
+      "title": "Warehouse Dispatch & Protective Packaging SOP",
+      "chars": 379,
+      "doc_name": "dispatch_packaging_sop_v1.0.txt",
+      "doc_family": "dispatch_packaging_sop",
+      "department": "Orders",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2026-02-18",
+      "sha256": "a824775d9559e3a6",
+      "status": "active"
+    },
+    {
+      "name": "doa_defect_verification_sop_v1.0.txt",
+      "title": "Dead-on-Arrival (DOA) Defect Verification SOP",
+      "chars": 506,
+      "doc_name": "doa_defect_verification_sop_v1.0.txt",
+      "doc_family": "doa_defect_verification_sop",
+      "department": "Products",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2026-02-15",
+      "sha256": "62285f277e54efd7",
+      "status": "active"
+    },
+    {
+      "name": "dpdp_customer_privacy_sop_v1.0.txt",
+      "title": "Customer Privacy and DPDP Act 2023 Handling SOP",
+      "chars": 548,
+      "doc_name": "dpdp_customer_privacy_sop_v1.0.txt",
+      "doc_family": "dpdp_customer_privacy_sop",
+      "department": "Customers",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2026-03-15",
+      "sha256": "dabc2d4d28b2b47f",
+      "status": "active"
+    },
+    {
+      "name": "emi_no_cost_policy_v1.0.docx",
+      "title": "No-Cost EMI and Card Financing Policy",
+      "chars": 525,
+      "doc_name": "emi_no_cost_policy_v1.0.docx",
+      "doc_family": "emi_no_cost_policy",
+      "department": "Orders",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2026-04-05",
+      "sha256": "1a63f3dc53d7a4cb",
+      "status": "active"
+    },
+    {
+      "name": "escalation_matrix_v1.0.docx",
+      "title": "Customer Complaint Escalation Matrix",
+      "chars": 563,
+      "doc_name": "escalation_matrix_v1.0.docx",
+      "doc_family": "escalation_matrix",
+      "department": "Customers",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2026-01-20",
+      "sha256": "6eef8cbc70955023",
+      "status": "active"
+    },
+    {
+      "name": "exchange_tradein_policy_v1.0.txt",
+      "title": "Old Device Exchange and Trade-In Policy",
+      "chars": 442,
+      "doc_name": "exchange_tradein_policy_v1.0.txt",
+      "doc_family": "exchange_tradein_policy",
+      "department": "Customers",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2026-04-01",
+      "sha256": "04a174de35355ae3",
+      "status": "active"
+    },
+    {
+      "name": "extended_warranty_policy_v1.0.pdf",
+      "title": "Indore Electronics Store ? Internal Policy (Confidential",
+      "chars": 380,
+      "doc_name": "extended_warranty_policy_v1.0.pdf",
+      "doc_family": "extended_warranty_policy",
+      "department": "Products",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2025-02-01",
+      "sha256": "da53c019cf5e9e29",
+      "status": "superseded"
+    },
+    {
+      "name": "extended_warranty_policy_v2.0.pdf",
+      "title": "Extended Warranty Protection Plan ? Version 2.0",
+      "chars": 665,
+      "doc_name": "extended_warranty_policy_v2.0.pdf",
+      "doc_family": "extended_warranty_policy",
+      "department": "Products",
+      "version": "2.0",
+      "version_key": [
+        2,
+        0
+      ],
+      "effective_date": "2026-07-01",
+      "sha256": "4e72d9112ed0d0ef",
+      "status": "active"
+    },
+    {
+      "name": "gst_invoice_reissue_policy_v1.0.pdf",
+      "title": "GST Invoice and B2B Billing Policy",
+      "chars": 588,
+      "doc_name": "gst_invoice_reissue_policy_v1.0.pdf",
+      "doc_family": "gst_invoice_reissue_policy",
+      "department": "Customers",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2026-01-12",
+      "sha256": "1831609a6b29f154",
+      "status": "active"
+    },
+    {
+      "name": "laptop_catalog_specs_v1.0.docx",
+      "title": "Laptop Product Specifications & Pricing",
+      "chars": 521,
+      "doc_name": "laptop_catalog_specs_v1.0.docx",
+      "doc_family": "laptop_catalog_specs",
+      "department": "Products",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2026-05-01",
+      "sha256": "7227ec45664c02e6",
+      "status": "active"
+    },
+    {
+      "name": "loyalty_rewards_faq_v1.0.txt",
+      "title": "Indore Rewards Loyalty Program FAQ",
+      "chars": 450,
+      "doc_name": "loyalty_rewards_faq_v1.0.txt",
+      "doc_family": "loyalty_rewards_faq",
+      "department": "Customers",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2026-02-01",
+      "sha256": "4cb2b43cc44b5807",
+      "status": "active"
+    },
+    {
+      "name": "open_box_delivery_checklist_v1.0.txt",
+      "title": "Open-Box Delivery Verification Checklist",
+      "chars": 435,
+      "doc_name": "open_box_delivery_checklist_v1.0.txt",
+      "doc_family": "open_box_delivery_checklist",
+      "department": "Orders",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2026-05-12",
+      "sha256": "5ab3dee16f629a46",
+      "status": "active"
+    },
+    {
+      "name": "order_cancellation_sop_v1.0.txt",
+      "title": "Order Cancellation SOP",
+      "chars": 404,
+      "doc_name": "order_cancellation_sop_v1.0.txt",
+      "doc_family": "order_cancellation_sop",
+      "department": "Orders",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2026-02-05",
+      "sha256": "b2846e6fcf1263d0",
+      "status": "active"
+    },
+    {
+      "name": "order_hold_fraud_checks_v1.0.txt",
+      "title": "Order Hold and Fraud Screening Policy",
+      "chars": 352,
+      "doc_name": "order_hold_fraud_checks_v1.0.txt",
+      "doc_family": "order_hold_fraud_checks",
+      "department": "Orders",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2026-03-18",
+      "sha256": "24d70b1f71afa0b0",
+      "status": "active"
+    },
+    {
+      "name": "pci_dss_payment_security_v1.0.txt",
+      "title": "PCI-DSS Payment Security Basics for Staff",
+      "chars": 418,
+      "doc_name": "pci_dss_payment_security_v1.0.txt",
+      "doc_family": "pci_dss_payment_security",
+      "department": "Orders",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2026-03-25",
+      "sha256": "960d9c722741f6c3",
+      "status": "active"
+    },
+    {
+      "name": "price_match_guarantee_v1.0.txt",
+      "title": "Indore Price Match Guarantee Policy",
+      "chars": 459,
+      "doc_name": "price_match_guarantee_v1.0.txt",
+      "doc_family": "price_match_guarantee",
+      "department": "Customers",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2026-03-01",
+      "sha256": "2a569e14e6893130",
+      "status": "active"
+    },
+    {
+      "name": "product_safety_recall_sop_v1.0.txt",
+      "title": "Manufacturer Product Safety Recall SOP",
+      "chars": 398,
+      "doc_name": "product_safety_recall_sop_v1.0.txt",
+      "doc_family": "product_safety_recall_sop",
+      "department": "Products",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2026-04-22",
+      "sha256": "7ad9be5aaa06df86",
+      "status": "active"
+    },
+    {
+      "name": "product_safety_recall_sop_v1.0_backup.txt",
+      "title": "Manufacturer Product Safety Recall SOP",
+      "chars": 398,
+      "doc_name": "product_safety_recall_sop_v1.0_backup.txt",
+      "doc_family": "product_safety_recall_sop",
+      "department": "Products",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2026-04-22",
+      "sha256": "7ad9be5aaa06df86",
+      "status": "duplicate"
+    },
+    {
+      "name": "refund_processing_sla_v1.0.txt",
+      "title": "Refund Processing Timeline and Modes",
+      "chars": 453,
+      "doc_name": "refund_processing_sla_v1.0.txt",
+      "doc_family": "refund_processing_sla",
+      "department": "Orders",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2026-03-10",
+      "sha256": "1504311f67e0e6bf",
+      "status": "active"
+    },
+    {
+      "name": "return_policy_v1.0.pdf",
+      "title": "Return Policy ? Version 1.0",
+      "chars": 657,
+      "doc_name": "return_policy_v1.0.pdf",
+      "doc_family": "return_policy",
+      "department": "Customers",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2025-01-15",
+      "sha256": "30336a9004549cdd",
+      "status": "superseded"
+    },
+    {
+      "name": "return_policy_v2.0.pdf",
+      "title": "Return Policy ? Version 2.0",
+      "chars": 814,
+      "doc_name": "return_policy_v2.0.pdf",
+      "doc_family": "return_policy",
+      "department": "Customers",
+      "version": "2.0",
+      "version_key": [
+        2,
+        0
+      ],
+      "effective_date": "2026-06-01",
+      "sha256": "cacae5cd116873aa",
+      "status": "active"
+    },
+    {
+      "name": "return_policy_v2.0_copy.pdf",
+      "title": "Return Policy ? Version 2.0",
+      "chars": 814,
+      "doc_name": "return_policy_v2.0_copy.pdf",
+      "doc_family": "return_policy",
+      "department": "Customers",
+      "version": "2.0",
+      "version_key": [
+        2,
+        0
+      ],
+      "effective_date": "2026-06-01",
+      "sha256": "cacae5cd116873aa",
+      "status": "duplicate"
+    },
+    {
+      "name": "shipping_delivery_policy_v1.0.docx",
+      "title": "Shipping & Delivery Policy \u2014 Version 1.0 (2025-04-01",
+      "chars": 351,
+      "doc_name": "shipping_delivery_policy_v1.0.docx",
+      "doc_family": "shipping_delivery_policy",
+      "department": "Orders",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2025-04-01",
+      "sha256": "65e899b2631385fc",
+      "status": "superseded"
+    },
+    {
+      "name": "shipping_delivery_policy_v2.0.docx",
+      "title": "Shipping & Delivery Policy \u2014 Version 2.0 (2026-06-15",
+      "chars": 553,
+      "doc_name": "shipping_delivery_policy_v2.0.docx",
+      "doc_family": "shipping_delivery_policy",
+      "department": "Orders",
+      "version": "2.0",
+      "version_key": [
+        2,
+        0
+      ],
+      "effective_date": "2026-06-15",
+      "sha256": "2206c426026efeef",
+      "status": "active"
+    },
+    {
+      "name": "smartphone_specs_catalog_v1.0.docx",
+      "title": "Smartphone Specs & Standard Warranty Matrix",
+      "chars": 496,
+      "doc_name": "smartphone_specs_catalog_v1.0.docx",
+      "doc_family": "smartphone_specs_catalog",
+      "department": "Products",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2026-04-15",
+      "sha256": "26e76c33dda4d7b4",
+      "status": "active"
+    },
+    {
+      "name": "store_hours_and_branches_v1.0.txt",
+      "title": "Indore Electronics Store \u2014 Store Hours and Branches",
+      "chars": 479,
+      "doc_name": "store_hours_and_branches_v1.0.txt",
+      "doc_family": "store_hours_and_branches",
+      "department": "Customers",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2026-01-01",
+      "sha256": "dfd19579e07e2a27",
+      "status": "active"
+    },
+    {
+      "name": "tv_installation_guide_v1.0.docx",
+      "title": "Smart TV Wall-Mount Installation Guide & Charges",
+      "chars": 534,
+      "doc_name": "tv_installation_guide_v1.0.docx",
+      "doc_family": "tv_installation_guide",
+      "department": "Products",
+      "version": "1.0",
+      "version_key": [
+        1,
+        0
+      ],
+      "effective_date": "2026-03-20",
+      "sha256": "575ca97471eb0535",
+      "status": "active"
+    }
+  ],
+  "conflicts": [
+    {
+      "type": "exact_duplicate",
+      "doc_family": "product_safety_recall_sop",
+      "kept": "product_safety_recall_sop_v1.0.txt",
+      "flagged": "product_safety_recall_sop_v1.0_backup.txt",
+      "reason": "Identical SHA-256 hash (7ad9be5aaa06df86)"
+    },
+    {
+      "type": "exact_duplicate",
+      "doc_family": "return_policy",
+      "kept": "return_policy_v2.0.pdf",
+      "flagged": "return_policy_v2.0_copy.pdf",
+      "reason": "Identical SHA-256 hash (cacae5cd116873aa)"
+    },
+    {
+      "type": "version_conflict",
+      "doc_family": "customer_support_sla",
+      "kept": "customer_support_sla_v2.0.docx (v2.0)",
+      "flagged": "customer_support_sla_v1.0.docx (v1.0)",
+      "reason": "Newer version preferred by default during retrieval."
+    },
+    {
+      "type": "version_conflict",
+      "doc_family": "extended_warranty_policy",
+      "kept": "extended_warranty_policy_v2.0.pdf (v2.0)",
+      "flagged": "extended_warranty_policy_v1.0.pdf (v1.0)",
+      "reason": "Newer version preferred by default during retrieval."
+    },
+    {
+      "type": "version_conflict",
+      "doc_family": "return_policy",
+      "kept": "return_policy_v2.0.pdf (v2.0)",
+      "flagged": "return_policy_v1.0.pdf (v1.0)",
+      "reason": "Newer version preferred by default during retrieval."
+    },
+    {
+      "type": "version_conflict",
+      "doc_family": "shipping_delivery_policy",
+      "kept": "shipping_delivery_policy_v2.0.docx (v2.0)",
+      "flagged": "shipping_delivery_policy_v1.0.docx (v1.0)",
+      "reason": "Newer version preferred by default during retrieval."
+    }
+  ],
+  "texts": [
+    "Split Air Conditioner Installation SOP Version: 1.0 | Effective Date: 2026-04-10 | Department: Products Standard split AC installation covers indoor/outdoor unit mounting and up to 3 meters of copper piping. Extra copper piping is billed at Rs. 850 per meter plus GST. Stabilizer is mandatory for voltage zones outside 180V-260V. Outdoor condenser unit must maintain at least 30 cm rear airflow clearance and weather-shielded bracket mounting.",
+    "Audio Gear and Accessories Warranty Policy Version: 1.0 | Effective Date: 2026-01-25 | Department: Products Wireless earbuds, headphones, and Bluetooth speakers include a 12-month limited brand warranty against manufacturing defects. Ear tips, foam cushions, and braided cables carry a 3-month accessory warranty. Hygiene-sensitive opened earbuds are non-returnable unless defective.",
+    "Battery Safety and E-Waste Recycling Policy Version: 1.0 | Effective Date: 2026-02-28 | Department: Products Swollen or damaged lithium-ion batteries must be isolated in fire-resistant sand buckets and never shipped via standard courier. All three Indore branches host free e-waste drop-off bins compliant with India E-Waste Management Rules 2022. Recycled items are handed to authorized recycler GreenCycle MP.",
+    "Bulk and Corporate Procurement Orders Policy Version: 1.0 | Effective Date: 2026-04-08 | Department: Orders Orders of 10 or more identical units qualify for corporate tier discounts (4 to 9 percent depending on category) and a dedicated account manager. Payment terms for approved Indore corporate partners are 50 percent advance and 50 percent within 15 days of delivery.",
+    "Cash on Delivery (COD) Rules Version: 1.0 | Effective Date: 2026-01-10 | Department: Orders Cash on Delivery is available within Indore city and select Madhya Pradesh PIN codes up to a maximum invoice value of Rs. 25,000. Orders above Rs. 25,000 must be paid via UPI, NetBanking, Debit/Credit Card, or No-Cost EMI. Page 1 - Internal Use Only COD Verification First-time COD orders above Rs. 10,000 require automated OTP confirmation before warehouse dispatch. Three consecutive failed COD refusals pause COD eligibility for 90 days. Page 2 - Internal Use Only",
+    "Customer Support SLA \u2014 Version 1.0 (2025-03-01) Department: Customers. Effective Date: 2025-03-01. Version: 1.0. Phone and email queries must receive a first response within 4 business hours. Escalated billing disputes are resolved within 5 business days. Priority | First Response | Resolution Target High | 4 hours | 2 days Standard | 12 hours | 5 days",
+    "Customer Support SLA \u2014 Version 2.0 (2026-05-10) Department: Customers. Effective Date: 2026-05-10. Version: 2.0. Supersedes v1.0. Phone and chat queries must receive a first response within 30 minutes during store hours (10 AM to 9 PM IST). Email tickets must receive a first response within 2 business hours. Billing disputes are resolved within 48 hours. Priority | First Response | Resolution Target Critical (DOA/Payment) | 15 minutes | 12 hours High | 30 minutes | 24 hours Standard | 2 hours | 48 hours",
+    "Damaged-in-Transit Courier Claim SOP Version: 1.0 | Effective Date: 2026-05-01 | Department: Orders Customers must report visible shipping damage within 48 hours of delivery with 4 clear photos (outer box, shipping label, inner cushioning, damaged product). Verified claims receive replacement dispatch within 2 business days while the operations team files a parallel insurer claim with the courier partner.",
+    "Showroom Demo Unit & Open-Box Clearance Rules Version: 1.0 | Effective Date: 2026-05-05 | Department: Products Clearance/demo units are clearly tagged OPEN-BOX with a 20 to 35 percent discount off MRP. All demo units carry a 6-month Indore Electronics Store functional warranty (excludes minor cosmetic blemishes) and are final sale unless DOA within 48 hours.",
+    "Warehouse Dispatch & Protective Packaging SOP Version: 1.0 | Effective Date: 2026-02-18 | Department: Orders Fragile electronics (monitors, TVs, laptops) require double-wall corrugated cartons, 2-layer bubble wrap, and 'FRAGILE \u2014 THIS SIDE UP' labels. Tamper-evident barcode tape must cover all seams; dispatch video recording captures packing of orders valued above Rs. 15,000.",
+    "Dead-on-Arrival (DOA) Defect Verification SOP Version: 1.0 | Effective Date: 2026-02-15 | Department: Products A product qualifies as DOA if it fails to power on or exhibits a confirmed factory hardware defect within 7 days of delivery. Technicians must capture serial/IMEI photo, unboxing video if available, and run brand diagnostic tool to generate a DOA ticket number. DOA claims for ACs, TVs above 43 inches, and refrigerators require a brand technician home-visit report before replacement dispatch.",
+    "Customer Privacy and DPDP Act 2023 Handling SOP Version: 1.0 | Effective Date: 2026-03-15 | Department: Customers Support agents must NEVER ask customers to send full Aadhaar numbers, PAN numbers, full debit/credit card numbers, CVV, or OTPs over chat or email. For identity verification during high-value pickups above Rs. 25,000, inspect masked government ID in person and record only the last 4 digits. Customer data deletion requests under the DPDP Act 2023 must be forwarded to privacy@indore-electronics.example and fulfilled within 30 days.",
+    "No-Cost EMI and Card Financing Policy Department: Orders. Version: 1.0. Effective Date: 2026-04-05. No-Cost EMI is offered on eligible orders above Rs. 10,000 across 3, 6, and 9 month tenures with partner banks. Processing fee of Rs. 199 plus GST may be charged by the issuing bank. Foreclosure or partial cancellation rules follow issuing bank T&C. Tenure | Min Order Value | Eligibility 3 Months | Rs. 10,000 | All electronics 6 Months | Rs. 18,000 | Smartphones, Laptops, TVs 9 Months | Rs. 30,000 | Laptops, ACs, 55\"+ TVs",
+    "Customer Complaint Escalation Matrix Department: Customers. Version: 1.0. Effective Date: 2026-01-20. Level 1 handles routine status, invoice copy, and accessory returns. Level 2 handles delayed refunds, courier damage, and warranty disputes. Level 3 (Store Operations Head) handles legal notices, chargebacks, and refunds above Rs. 50,000. Level | Owner Role | Authority Limit | SLA L1 | Support Associate | Up to Rs. 2,000 goodwill | Same day L2 | Shift Supervisor | Up to Rs. 10,000 goodwill | 24 hours L3 | Operations Head | Above Rs. 50,000 refund | 48 hours",
+    "Old Device Exchange and Trade-In Policy Version: 1.0 | Effective Date: 2026-04-01 | Department: Customers Customers may trade in working smartphones and laptops up to 5 years old against purchases above Rs. 15,000. Devices must pass a 12-point diagnostic check (screen, battery health >= 70 percent, Wi-Fi, camera, charging port). Data wipe certificate is issued after factory reset before final trade-in credit is deducted from the invoice.",
+    "Indore Electronics Store ? Internal Policy (Confidential) Extended Warranty Protection Plan ? Version 1.0 Effective Date: 2025-02-01 | Department: Products Legacy CarePlus Extended Warranty added 1 extra year beyond manufacturer warranty for smartphones and laptops at 8 percent of invoice value. Accidental liquid damage was excluded under Version 1.0. Page 1 - Internal Use Only",
+    "Extended Warranty Protection Plan ? Version 2.0 Effective Date: 2026-07-01 | Department: Products CarePlus v2.0 supersedes Version 1.0. Customers can purchase 1-year or 2-year extended warranty within 14 days of device purchase. Laptop CarePlus v2.0 costs 6 percent of invoice value per year and covers functional hardware defects plus one accidental screen replacement with a Rs. 2,500 deductible. Page 1 - Internal Use Only Exclusions Unauthorized third-party repairs, lost/stolen devices, and cosmetic scratches are excluded. Claims are processed through authorized brand service centers with cashless approval inside 3 business days. Page 2 - Internal Use Only",
+    "GST Invoice and B2B Billing Policy Version: 1.0 | Effective Date: 2026-01-12 | Department: Customers Business customers requesting GST input tax credit must provide a valid GSTIN at checkout before invoice generation. Retroactive GSTIN edits are permitted only within the same calendar month and before monthly GSTR-1 filing. Page 1 - Internal Use Only Duplicate invoice PDFs can be reissued within 15 minutes via the L1 support desk using the order ID and registered email. Invoices are archived securely for 8 financial years per Indian GST compliance rules. Page 2 - Internal Use Only",
+    "Laptop Product Specifications & Pricing Department: Products. Version: 1.0. Effective Date: 2026-05-01. All laptops include pre-activated Windows 11 Home or Linux as specified. On-site support is included for business-series SKUs. SKU Code | Model | CPU/RAM/SSD | Price (INR) | On-Site IND-LP-201 | ZenBook Work 14 | Core Ultra 5 / 16GB / 512GB | Rs. 62,990 | 1 year IND-LP-202 | CreatorPro 16 | Core i7 / 32GB / 1TB RTX4060 | Rs. 1,18,500 | 2 years IND-LP-203 | EduLite 15 | Ryzen 5 / 8GB / 512GB | Rs. 38,490 | Carry-in",
+    "Indore Rewards Loyalty Program FAQ Version: 1.0 | Effective Date: 2026-02-01 | Department: Customers Customers earn 2 reward points per Rs. 100 spent on smartphones, laptops, and audio gear. Each reward point equals Rs. 0.50. Points become redeemable 10 days after delivery and expire 12 months from the date of earning. Gold Tier unlocks at Rs. 75,000 annual spend and grants free express delivery within Indore city plus 1 extra point per Rs. 100.",
+    "Open-Box Delivery Verification Checklist Version: 1.0 | Effective Date: 2026-05-12 | Department: Orders Courier partners must cut the outer tamper-evident seal in the customer's presence and confirm model, serial/IMEI, physical screen integrity, and inbox accessories. Customers share the delivery OTP only AFTER completing physical inspection. Transit damage reported after OTP sign-off without unboxing proof escalates to L2 review.",
+    "Order Cancellation SOP Version: 1.0 | Effective Date: 2026-02-05 | Department: Orders Customers can cancel orders free of charge anytime before the order status reaches 'Dispatched'. Once dispatched, cancellation converts to a doorstep refusal or standard return request after delivery. Pre-order flagship smartphones require a Rs. 2,000 booking deposit, fully refundable if cancelled prior to dispatch.",
+    "Order Hold and Fraud Screening Policy Version: 1.0 | Effective Date: 2026-03-18 | Department: Orders Orders exceeding Rs. 60,000 with mismatched billing and shipping addresses enter a temporary 6-hour fraud verification hold. Risk team confirms order intent via registered phone call; unverified orders are auto-cancelled and refunded within 48 hours.",
+    "PCI-DSS Payment Security Basics for Staff Version: 1.0 | Effective Date: 2026-03-25 | Department: Orders Staff must NEVER record, type, screenshot, or store customer 16-digit card numbers, expiry dates, CVV, or PINs in tickets, spreadsheets, or chat tools. All online card payments flow strictly through the tokenized PCI-DSS Level 1 payment gateway. Phone-based payment requests must send a secure payment link only.",
+    "Indore Price Match Guarantee Policy Version: 1.0 | Effective Date: 2026-03-01 | Department: Customers Indore Electronics Store matches authorized Indian retail competitors on identical SKUs with matching manufacturer warranty. Price match requests must be submitted before purchase or within 48 hours of invoicing. Flash sales, refurbished stock, and marketplace coupon stacks are excluded. Maximum price match adjustment per customer per month is Rs. 5,000.",
+    "Manufacturer Product Safety Recall SOP Version: 1.0 | Effective Date: 2026-04-22 | Department: Products Upon receiving a manufacturer safety recall notice, inventory manager must freeze affected SKU batches within 2 hours across POS and online listings. Support team notifies impacted customers within 24 hours via registered SMS/email with free pickup and full refund or safe replacement options.",
+    "Manufacturer Product Safety Recall SOP Version: 1.0 | Effective Date: 2026-04-22 | Department: Products Upon receiving a manufacturer safety recall notice, inventory manager must freeze affected SKU batches within 2 hours across POS and online listings. Support team notifies impacted customers within 24 hours via registered SMS/email with free pickup and full refund or safe replacement options.",
+    "Refund Processing Timeline and Modes Version: 1.0 | Effective Date: 2026-03-10 | Department: Orders Approved refunds are initiated within 24 hours of successful return QC inspection. UPI refunds settle in 1 to 2 business days; Credit/Debit Card refunds settle in 5 to 7 business days; NetBanking takes 3 to 5 business days. COD order refunds are credited via NEFT/UPI only to the verified customer bank account within 3 business days after QC approval.",
+    "Return Policy ? Version 1.0 Effective Date: 2025-01-15 Department: Customers Under the legacy 2025 return policy, customers could return sealed and unsealed electronics within 30 calendar days of delivery for a full refund or store credit. Open-box inspection was optional. Restocking fee under v1.0 was 0 percent for all categories including laptops and televisions. Page 1 - Internal Use Only Exceptions and Legacy Return Window Accessories such as HDMI cables and phone cases could be exchanged up to 30 days after purchase at the Rajwada and Vijay Nagar counters. Original invoice was required for refunds exceeding Rs. 5000. Page 2 - Internal Use Only",
+    "Return Policy ? Version 2.0 Effective Date: 2026-06-01 Department: Customers This updated return policy supersedes Version 1.0. Customers may return eligible electronics within 7 calendar days of delivery only if unused, in original factory packaging, with all accessories and warranty seal intact. Large appliances (refrigerators, washing machines, split ACs) are eligible only for brand-authorized DOA replacement, not discretionary return. Page 1 - Internal Use Only Restocking Fees and Return Inspection Mandatory open-box inspection applies at doorstep or at the Vijay Nagar, Palasia, and Rajwada service desks. Opened non-defective laptops incur a 10 percent restocking fee under Version 2.0. Defective items verified within 7 days qualify for zero-fee replacement or full refund. Page 2 - Internal Use Only",
+    "Return Policy ? Version 2.0 Effective Date: 2026-06-01 Department: Customers This updated return policy supersedes Version 1.0. Customers may return eligible electronics within 7 calendar days of delivery only if unused, in original factory packaging, with all accessories and warranty seal intact. Large appliances (refrigerators, washing machines, split ACs) are eligible only for brand-authorized DOA replacement, not discretionary return. Page 1 - Internal Use Only Restocking Fees and Return Inspection Mandatory open-box inspection applies at doorstep or at the Vijay Nagar, Palasia, and Rajwada service desks. Opened non-defective laptops incur a 10 percent restocking fee under Version 2.0. Defective items verified within 7 days qualify for zero-fee replacement or full refund. Page 2 - Internal Use Only",
+    "Shipping & Delivery Policy \u2014 Version 1.0 (2025-04-01) Department: Orders. Effective Date: 2025-04-01. Version: 1.0. Legacy standard delivery within Indore took 4 to 6 business days. Express same-day shipping cost Rs. 299 for all orders. Tier | Charge | ETA Standard | Rs. 99 (free > Rs. 2,000) | 4-6 business days Express Same-Day | Rs. 299 | Same day",
+    "Shipping & Delivery Policy \u2014 Version 2.0 (2026-06-15) Department: Orders. Effective Date: 2026-06-15. Version: 2.0. Supersedes v1.0. Standard delivery within Indore city is free on orders above Rs. 999 and completes within 2 to 3 business days. Express same-day delivery costs Rs. 199 (free for Gold Tier members) for orders placed before 2:00 PM IST. Tier | Charge | ETA Standard (Indore) | Free > Rs. 999 (else Rs. 49) | 2-3 business days Express Same-Day | Rs. 199 (Gold: Free) | Same day if ordered < 2 PM Outstation MP | Rs. 149 | 4-6 business days",
+    "Smartphone Specs & Standard Warranty Matrix Department: Products. Version: 1.0. Effective Date: 2026-04-15. All retail smartphones carry 12 months manufacturer warranty on the handset and 6 months warranty on inbox charger/cable. SKU Code | Model | RAM/Storage | MRP (INR) | Warranty IND-PH-101 | VoltX Pro 5G | 8GB/256GB | Rs. 29,999 | 12 months handset IND-PH-102 | ApexNote 14 | 12GB/256GB | Rs. 44,999 | 12 months handset IND-PH-103 | BudgetAir 5G | 6GB/128GB | Rs. 13,499 | 12 months handset",
+    "Indore Electronics Store \u2014 Store Hours and Branches Version: 1.0 | Effective Date: 2026-01-01 | Department: Customers All three Indore branches (Vijay Nagar, Palasia, and Rajwada) operate daily from 10:00 AM to 9:00 PM IST. Service desks close at 8:00 PM IST. Holiday closure applies only on Republic Day (26 Jan), Independence Day (15 Aug), and Gandhi Jayanti (2 Oct). Central helpline number (synthetic): 0731-555-0199. Customer care email: support@indore-electronics.example.",
+    "Smart TV Wall-Mount Installation Guide & Charges Department: Products. Version: 1.0. Effective Date: 2026-03-20. Standard tabletop stand installation is free within Indore municipal limits. Wall-mount installation is booked within 48 hours of TV delivery. Do not open sealed TV boxes prior to brand technician arrival; premature unboxing voids transit-damage DOA protection. Screen Size | Standard Wall Mount | Heavy-Duty Swivel Mount 32 to 43 inch | Free | Rs. 1,299 50 to 55 inch | Rs. 499 | Rs. 1,999 65 inch+ | Rs. 999 | Rs. 2,999"
+  ],
+  "meta": [
+    {
+      "doc_id": 0,
+      "doc_name": "ac_installation_sop_v1.0.txt",
+      "doc_family": "ac_installation_sop",
+      "chunk_id": 0,
+      "department": "Products",
+      "version": "1.0",
+      "effective_date": "2026-04-10",
+      "sha256": "45f986ac21306140",
+      "status": "active"
+    },
+    {
+      "doc_id": 1,
+      "doc_name": "audio_accessories_warranty_v1.0.txt",
+      "doc_family": "audio_accessories_warranty",
+      "chunk_id": 0,
+      "department": "Products",
+      "version": "1.0",
+      "effective_date": "2026-01-25",
+      "sha256": "2a51bdf2dabb9c56",
+      "status": "active"
+    },
+    {
+      "doc_id": 2,
+      "doc_name": "battery_disposal_ewaste_v1.0.txt",
+      "doc_family": "battery_disposal_ewaste",
+      "chunk_id": 0,
+      "department": "Products",
+      "version": "1.0",
+      "effective_date": "2026-02-28",
+      "sha256": "f9d91a9caed2d7f6",
+      "status": "active"
+    },
+    {
+      "doc_id": 3,
+      "doc_name": "bulk_corporate_orders_v1.0.txt",
+      "doc_family": "bulk_corporate_orders",
+      "chunk_id": 0,
+      "department": "Orders",
+      "version": "1.0",
+      "effective_date": "2026-04-08",
+      "sha256": "2727b62d4096919d",
+      "status": "active"
+    },
+    {
+      "doc_id": 4,
+      "doc_name": "cod_payment_rules_v1.0.pdf",
+      "doc_family": "cod_payment_rules",
+      "chunk_id": 0,
+      "department": "Orders",
+      "version": "1.0",
+      "effective_date": "2026-01-10",
+      "sha256": "7d46bdbd7d875713",
+      "status": "active"
+    },
+    {
+      "doc_id": 5,
+      "doc_name": "customer_support_sla_v1.0.docx",
+      "doc_family": "customer_support_sla",
+      "chunk_id": 0,
+      "department": "Customers",
+      "version": "1.0",
+      "effective_date": "2025-03-01",
+      "sha256": "dc325e65d822143f",
+      "status": "superseded"
+    },
+    {
+      "doc_id": 6,
+      "doc_name": "customer_support_sla_v2.0.docx",
+      "doc_family": "customer_support_sla",
+      "chunk_id": 0,
+      "department": "Customers",
+      "version": "2.0",
+      "effective_date": "2026-05-10",
+      "sha256": "779f643f8af76bdc",
+      "status": "active"
+    },
+    {
+      "doc_id": 7,
+      "doc_name": "damaged_in_transit_claim_sop_v1.0.txt",
+      "doc_family": "damaged_in_transit_claim_sop",
+      "chunk_id": 0,
+      "department": "Orders",
+      "version": "1.0",
+      "effective_date": "2026-05-01",
+      "sha256": "8a0439ab4e8d6bb9",
+      "status": "active"
+    },
+    {
+      "doc_id": 8,
+      "doc_name": "demo_unit_clearance_rules_v1.0.txt",
+      "doc_family": "demo_unit_clearance_rules",
+      "chunk_id": 0,
+      "department": "Products",
+      "version": "1.0",
+      "effective_date": "2026-05-05",
+      "sha256": "cb90394cd9cd613f",
+      "status": "active"
+    },
+    {
+      "doc_id": 9,
+      "doc_name": "dispatch_packaging_sop_v1.0.txt",
+      "doc_family": "dispatch_packaging_sop",
+      "chunk_id": 0,
+      "department": "Orders",
+      "version": "1.0",
+      "effective_date": "2026-02-18",
+      "sha256": "a824775d9559e3a6",
+      "status": "active"
+    },
+    {
+      "doc_id": 10,
+      "doc_name": "doa_defect_verification_sop_v1.0.txt",
+      "doc_family": "doa_defect_verification_sop",
+      "chunk_id": 0,
+      "department": "Products",
+      "version": "1.0",
+      "effective_date": "2026-02-15",
+      "sha256": "62285f277e54efd7",
+      "status": "active"
+    },
+    {
+      "doc_id": 11,
+      "doc_name": "dpdp_customer_privacy_sop_v1.0.txt",
+      "doc_family": "dpdp_customer_privacy_sop",
+      "chunk_id": 0,
+      "department": "Customers",
+      "version": "1.0",
+      "effective_date": "2026-03-15",
+      "sha256": "dabc2d4d28b2b47f",
+      "status": "active"
+    },
+    {
+      "doc_id": 12,
+      "doc_name": "emi_no_cost_policy_v1.0.docx",
+      "doc_family": "emi_no_cost_policy",
+      "chunk_id": 0,
+      "department": "Orders",
+      "version": "1.0",
+      "effective_date": "2026-04-05",
+      "sha256": "1a63f3dc53d7a4cb",
+      "status": "active"
+    },
+    {
+      "doc_id": 13,
+      "doc_name": "escalation_matrix_v1.0.docx",
+      "doc_family": "escalation_matrix",
+      "chunk_id": 0,
+      "department": "Customers",
+      "version": "1.0",
+      "effective_date": "2026-01-20",
+      "sha256": "6eef8cbc70955023",
+      "status": "active"
+    },
+    {
+      "doc_id": 14,
+      "doc_name": "exchange_tradein_policy_v1.0.txt",
+      "doc_family": "exchange_tradein_policy",
+      "chunk_id": 0,
+      "department": "Customers",
+      "version": "1.0",
+      "effective_date": "2026-04-01",
+      "sha256": "04a174de35355ae3",
+      "status": "active"
+    },
+    {
+      "doc_id": 15,
+      "doc_name": "extended_warranty_policy_v1.0.pdf",
+      "doc_family": "extended_warranty_policy",
+      "chunk_id": 0,
+      "department": "Products",
+      "version": "1.0",
+      "effective_date": "2025-02-01",
+      "sha256": "da53c019cf5e9e29",
+      "status": "superseded"
+    },
+    {
+      "doc_id": 16,
+      "doc_name": "extended_warranty_policy_v2.0.pdf",
+      "doc_family": "extended_warranty_policy",
+      "chunk_id": 0,
+      "department": "Products",
+      "version": "2.0",
+      "effective_date": "2026-07-01",
+      "sha256": "4e72d9112ed0d0ef",
+      "status": "active"
+    },
+    {
+      "doc_id": 17,
+      "doc_name": "gst_invoice_reissue_policy_v1.0.pdf",
+      "doc_family": "gst_invoice_reissue_policy",
+      "chunk_id": 0,
+      "department": "Customers",
+      "version": "1.0",
+      "effective_date": "2026-01-12",
+      "sha256": "1831609a6b29f154",
+      "status": "active"
+    },
+    {
+      "doc_id": 18,
+      "doc_name": "laptop_catalog_specs_v1.0.docx",
+      "doc_family": "laptop_catalog_specs",
+      "chunk_id": 0,
+      "department": "Products",
+      "version": "1.0",
+      "effective_date": "2026-05-01",
+      "sha256": "7227ec45664c02e6",
+      "status": "active"
+    },
+    {
+      "doc_id": 19,
+      "doc_name": "loyalty_rewards_faq_v1.0.txt",
+      "doc_family": "loyalty_rewards_faq",
+      "chunk_id": 0,
+      "department": "Customers",
+      "version": "1.0",
+      "effective_date": "2026-02-01",
+      "sha256": "4cb2b43cc44b5807",
+      "status": "active"
+    },
+    {
+      "doc_id": 20,
+      "doc_name": "open_box_delivery_checklist_v1.0.txt",
+      "doc_family": "open_box_delivery_checklist",
+      "chunk_id": 0,
+      "department": "Orders",
+      "version": "1.0",
+      "effective_date": "2026-05-12",
+      "sha256": "5ab3dee16f629a46",
+      "status": "active"
+    },
+    {
+      "doc_id": 21,
+      "doc_name": "order_cancellation_sop_v1.0.txt",
+      "doc_family": "order_cancellation_sop",
+      "chunk_id": 0,
+      "department": "Orders",
+      "version": "1.0",
+      "effective_date": "2026-02-05",
+      "sha256": "b2846e6fcf1263d0",
+      "status": "active"
+    },
+    {
+      "doc_id": 22,
+      "doc_name": "order_hold_fraud_checks_v1.0.txt",
+      "doc_family": "order_hold_fraud_checks",
+      "chunk_id": 0,
+      "department": "Orders",
+      "version": "1.0",
+      "effective_date": "2026-03-18",
+      "sha256": "24d70b1f71afa0b0",
+      "status": "active"
+    },
+    {
+      "doc_id": 23,
+      "doc_name": "pci_dss_payment_security_v1.0.txt",
+      "doc_family": "pci_dss_payment_security",
+      "chunk_id": 0,
+      "department": "Orders",
+      "version": "1.0",
+      "effective_date": "2026-03-25",
+      "sha256": "960d9c722741f6c3",
+      "status": "active"
+    },
+    {
+      "doc_id": 24,
+      "doc_name": "price_match_guarantee_v1.0.txt",
+      "doc_family": "price_match_guarantee",
+      "chunk_id": 0,
+      "department": "Customers",
+      "version": "1.0",
+      "effective_date": "2026-03-01",
+      "sha256": "2a569e14e6893130",
+      "status": "active"
+    },
+    {
+      "doc_id": 25,
+      "doc_name": "product_safety_recall_sop_v1.0.txt",
+      "doc_family": "product_safety_recall_sop",
+      "chunk_id": 0,
+      "department": "Products",
+      "version": "1.0",
+      "effective_date": "2026-04-22",
+      "sha256": "7ad9be5aaa06df86",
+      "status": "active"
+    },
+    {
+      "doc_id": 26,
+      "doc_name": "product_safety_recall_sop_v1.0_backup.txt",
+      "doc_family": "product_safety_recall_sop",
+      "chunk_id": 0,
+      "department": "Products",
+      "version": "1.0",
+      "effective_date": "2026-04-22",
+      "sha256": "7ad9be5aaa06df86",
+      "status": "duplicate"
+    },
+    {
+      "doc_id": 27,
+      "doc_name": "refund_processing_sla_v1.0.txt",
+      "doc_family": "refund_processing_sla",
+      "chunk_id": 0,
+      "department": "Orders",
+      "version": "1.0",
+      "effective_date": "2026-03-10",
+      "sha256": "1504311f67e0e6bf",
+      "status": "active"
+    },
+    {
+      "doc_id": 28,
+      "doc_name": "return_policy_v1.0.pdf",
+      "doc_family": "return_policy",
+      "chunk_id": 0,
+      "department": "Customers",
+      "version": "1.0",
+      "effective_date": "2025-01-15",
+      "sha256": "30336a9004549cdd",
+      "status": "superseded"
+    },
+    {
+      "doc_id": 29,
+      "doc_name": "return_policy_v2.0.pdf",
+      "doc_family": "return_policy",
+      "chunk_id": 0,
+      "department": "Customers",
+      "version": "2.0",
+      "effective_date": "2026-06-01",
+      "sha256": "cacae5cd116873aa",
+      "status": "active"
+    },
+    {
+      "doc_id": 30,
+      "doc_name": "return_policy_v2.0_copy.pdf",
+      "doc_family": "return_policy",
+      "chunk_id": 0,
+      "department": "Customers",
+      "version": "2.0",
+      "effective_date": "2026-06-01",
+      "sha256": "cacae5cd116873aa",
+      "status": "duplicate"
+    },
+    {
+      "doc_id": 31,
+      "doc_name": "shipping_delivery_policy_v1.0.docx",
+      "doc_family": "shipping_delivery_policy",
+      "chunk_id": 0,
+      "department": "Orders",
+      "version": "1.0",
+      "effective_date": "2025-04-01",
+      "sha256": "65e899b2631385fc",
+      "status": "superseded"
+    },
+    {
+      "doc_id": 32,
+      "doc_name": "shipping_delivery_policy_v2.0.docx",
+      "doc_family": "shipping_delivery_policy",
+      "chunk_id": 0,
+      "department": "Orders",
+      "version": "2.0",
+      "effective_date": "2026-06-15",
+      "sha256": "2206c426026efeef",
+      "status": "active"
+    },
+    {
+      "doc_id": 33,
+      "doc_name": "smartphone_specs_catalog_v1.0.docx",
+      "doc_family": "smartphone_specs_catalog",
+      "chunk_id": 0,
+      "department": "Products",
+      "version": "1.0",
+      "effective_date": "2026-04-15",
+      "sha256": "26e76c33dda4d7b4",
+      "status": "active"
+    },
+    {
+      "doc_id": 34,
+      "doc_name": "store_hours_and_branches_v1.0.txt",
+      "doc_family": "store_hours_and_branches",
+      "chunk_id": 0,
+      "department": "Customers",
+      "version": "1.0",
+      "effective_date": "2026-01-01",
+      "sha256": "dfd19579e07e2a27",
+      "status": "active"
+    },
+    {
+      "doc_id": 35,
+      "doc_name": "tv_installation_guide_v1.0.docx",
+      "doc_family": "tv_installation_guide",
+      "chunk_id": 0,
+      "department": "Products",
+      "version": "1.0",
+      "effective_date": "2026-03-20",
+      "sha256": "575ca97471eb0535",
+      "status": "active"
+    }
+  ]
+}

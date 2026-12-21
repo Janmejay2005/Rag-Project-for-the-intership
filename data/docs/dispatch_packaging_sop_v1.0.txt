@@ -1,0 +1,5 @@
+Warehouse Dispatch & Protective Packaging SOP
+Version: 1.0 | Effective Date: 2026-02-18 | Department: Orders
+
+Fragile electronics (monitors, TVs, laptops) require double-wall corrugated cartons, 2-layer bubble wrap, and 'FRAGILE — THIS SIDE UP' labels.
+Tamper-evident barcode tape must cover all seams; dispatch video recording captures packing of orders valued above Rs. 15,000.

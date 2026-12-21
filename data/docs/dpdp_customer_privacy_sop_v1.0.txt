@@ -1,0 +1,6 @@
+Customer Privacy and DPDP Act 2023 Handling SOP
+Version: 1.0 | Effective Date: 2026-03-15 | Department: Customers
+
+Support agents must NEVER ask customers to send full Aadhaar numbers, PAN numbers, full debit/credit card numbers, CVV, or OTPs over chat or email.
+For identity verification during high-value pickups above Rs. 25,000, inspect masked government ID in person and record only the last 4 digits.
+Customer data deletion requests under the DPDP Act 2023 must be forwarded to privacy@indore-electronics.example and fulfilled within 30 days.
